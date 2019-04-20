@@ -4,7 +4,7 @@ This is an online course system that allows faculties and students to add, edit,
 * Admin: _An admin has access to manage all the users._
 * Faculty: _A faculty can view, add, edit, delete his/her courses._  
 * Student: _A student can view, add, delete, rate his/her courses._  
-* Anonymous: _An anonymous can view the homepage and this signature courses._ 
+* Anonymous: _An anonymous can view the homepage and the signature courses of school._ 
 
      Role        | Username      | password|
     | ----------- |:-------------:| -------:|
