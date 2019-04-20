@@ -6,7 +6,7 @@ This is an online course system that allows faculties and students to add, edit,
 * Student: _A student can view, add, delete, rate his/her courses._  
 * Anonymous: _An anonymous can view the homepage and the signature courses of school._ 
 
-     Role        | Username      | password|
+    | Role        | Username      | password|
     | ----------- |:-------------:| -------:|
     | Admin       | test_admin    | 1       |
     | Faculty     | test_faculty  | 1       |
@@ -15,7 +15,7 @@ This is an online course system that allows faculties and students to add, edit,
 ### Use case
 * Anonymous: 
 ```
-view course list(rating sort - top courses)
+view course list(rating sort - signature courses)
 view school info(location using google map)
 ```
 * Admin: 
