@@ -40,5 +40,7 @@ This is an online course system that allows faculties and students to add, edit,
  > register, rate and drop a course
  > view course website
 ```
-
 ***
+Group Members:  
+Wen Zhang(github@wen-ivy-zhang)  
+Zhe Feng(github@sunnyfz309)  
